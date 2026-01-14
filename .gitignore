@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+dist/
+build/
+downloads/
+
+# FFmpeg Executables (Prevent uploading 100MB+ binaries)
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+Ray's Media Downloader.exe
+Media Downloader.zip
+run_app.pkg
+
+# Local Media Downloads
+downloads/
+*.mp3
+*.mp4
+*.webm
+*.m4a
+*.zip
+*.exe
+PyMediaHub_Portable/
+downloads/
+ffmpeg.exe
+ffprobe.exe
+__pycache__/
+
+# Streamlit/IDE configs
+.streamlit/
+.vscode/
+.DS_Store
